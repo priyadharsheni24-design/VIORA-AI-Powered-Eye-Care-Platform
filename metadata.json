@@ -1,0 +1,6 @@
+{
+  "name": "Viora — Personal Eye Care Portal",
+  "description": "Personal eye-care workspace for prescription understanding, guided vision screening, habit streaks, daily wellness, and Viora AI guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
